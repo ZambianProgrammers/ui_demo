@@ -1,0 +1,84 @@
+@layer theme {
+    /* light (default) */
+    [data-theme="sunset"] {
+        color-scheme: light;
+
+        /* ---------- Surfaces ---------- */
+        --cs-color-canvas:   #FBF4EA;   /* warm cream, like late-afternoon paper */
+        --cs-color-surface:  #FFFFFF;
+        --cs-color-line:     #E4D6C2;   /* warm sand line */
+        --cs-on-surface:     #2A2118;   /* deep warm brown-black text */
+        --cs-on-primary:     #FFF7EE;
+        --cs-on-secondary:   #0F2029;   /* deep sky, on light blue */
+        --cs-color-link:     #C25A1E;   /* burnt sunset orange */
+        --cs-on-accent:     #FFF7EE;
+
+        /* ---------- Card ---------- */
+        --cs-color-card-header:  #FBE9D4;   /* soft amber */
+        --cs-color-card-surface: #FFFFFF;
+
+        /* ---------- Primary — sunset orange ---------- */
+        --cs-color-primary:       #E2703A;   /* sun at the horizon */
+        --cs-color-primary-hover: #C85C2C;   /* deeper, later in the day */
+
+        /* ---------- Secondary — deep sky blue ---------- */
+        --cs-color-secondary:       #2F5C82;   /* twilight sky */
+        --cs-color-secondary-hover: #24486A;   /* dusk */
+
+        /* ---------- Accents (dusk rose + amber) ---------- */
+        --cs-color-accent:        #B85577;   /* rose-pink afterglow */
+        --cs-color-accent-hover:  #B85577;
+        --cs-color-accent-soft:   #F8E1E8;
+        --cs-color-accent-soft-fg:#8C2F4E;
+
+        --cs-color-warning:       #C98A2B;   /* warm amber, low sun */
+        --cs-color-warning-fg:    #FFFFFF;
+
+        /* ---------- Geometry & shadow ---------- */
+        --cs-radius:        0.5rem;                    /* light round */
+        --cs-color-shadow:  #2A211822;                 /* warm neutral shadow */
+      }
+
+      /* ============================================================
+         DARK — deep indigo canvas, brighter sunset orange, lifted
+         sky blue
+         ============================================================ */
+      [data-theme="sunset"].dark {
+        color-scheme: dark;
+
+        /* ---------- Surfaces ---------- */
+        --cs-color-canvas:   #140F1A;   /* deep indigo-black, night sky */
+        --cs-color-surface:  #1F1826;   /* dusk card, lifted off canvas */
+        --cs-color-line:     #3A2D44;   /* muted plum line */
+        --cs-on-surface:     #F2E8DC;   /* warm off-white, moonlit paper */
+        --cs-on-primary:     #1A120C;   /* deep brown, on bright orange */
+        --cs-on-secondary:   #0F2029;
+        --cs-color-link:     #F08A4B;   /* lifted sunset orange */
+        --cs-on-accent:     #FFF7EE;
+
+        /* ---------- Card ---------- */
+        --cs-color-card-header:  #2A2033;   /* deeper dusk header */
+        --cs-color-card-surface: #1F1826;
+
+        /* ---------- Primary — brighter orange for dark bg ---------- */
+        --cs-color-primary:       #F08A4B;   /* glowing horizon */
+        --cs-color-primary-hover: #F5A06B;   /* brighter, warmer */
+
+        /* ---------- Secondary — lifted sky blue ---------- */
+        --cs-color-secondary:       #8FB6D1;   /* hazy evening sky */
+        --cs-color-secondary-hover: #A7C7DE;   /* lighter, pre-dawn */
+
+        /* ---------- Accents ---------- */
+        --cs-color-accent:        #88303A;   /* soft dusk rose */
+        --cs-color-accent-hover:  #EFA3B5;
+        --cs-color-accent-soft:   #382028;
+        --cs-color-accent-soft-fg:#F0AEC0;
+
+        --cs-color-warning:       #E8B45A;   /* warm amber, lit by horizon */
+        --cs-color-warning-fg:    #211603;
+
+        /* ---------- Geometry & shadow ---------- */
+        --cs-radius:        0.875rem;   /* dark rounder */
+        --cs-color-shadow:  none;
+      }
+}

@@ -1,0 +1,7 @@
+/* Tailwind's utilities imported first so our theme can override Tailwind theme's*/
+@import 'tailwindcss/theme.css';
+@import 'tailwindcss/utilities.css';
+@import '#lib/styles/index.css';
+
+@plugin '@tailwindcss/forms';
+@plugin '@tailwindcss/typography';

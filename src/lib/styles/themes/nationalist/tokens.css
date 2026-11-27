@@ -1,0 +1,86 @@
+@layer theme {
+    /* light (default) */
+    [data-theme="nationalist"] {
+        color-scheme: light;
+
+        /* ---------- Surfaces ---------- */
+        --cs-color-canvas:   #F7F4EC;   /* warm cream, like aged paper */
+        --cs-color-surface:  #FFFFFF;
+        --cs-color-line:     #D9D3C4;   /* warm gray line */
+        --cs-on-surface:     #1C1C1C;   /* near-black text (the flag's black) */
+        --cs-on-primary:     #FFFFFF;
+        --cs-on-secondary:   #0F2A12;   /* deep green text */
+        --cs-color-link:     #C8102E;   /* Zambian red */
+        --cs-on-accent:     #FFFFFF;
+
+        /* ---------- Card ---------- */
+        --cs-color-card-header:  #EDF3E7;   /* soft green-tinted */
+        --cs-color-card-surface: #FFFFFF;
+
+        /* ---------- Primary — Zambian green ---------- */
+        --cs-color-primary:       #198A00;   /* flag green */
+        --cs-color-primary-hover: #146B00;   /* darker green on hover */
+
+        /* ---------- Secondary — black / eagle shadow ---------- */
+        --cs-color-secondary:       #1C1C1C;
+        --cs-color-secondary-hover: #2E2E2E;
+
+        /* ---------- Accents (map to flag's red + orange) ---------- */
+        --cs-color-accent:        #C8102E;   /* Zambian red */
+        --cs-color-accent-hover:  #A50D25;
+        --cs-color-accent-soft:   #FBE4E7;
+        --cs-color-accent-soft-fg:#7A0A1C;
+
+        --cs-color-warning:       #EF7D00;   /* Zambian orange (minerals) */
+        --cs-color-warning-fg:    #FFFFFF;
+
+        /* ---------- Geometry & shadow ---------- */
+        --cs-radius:        0.5rem;                       /* light round */
+        --cs-color-shadow:  #1C1C1C22;                    /* neutral, not green */
+
+        /* Full flag branding */
+        --cs-color-flag-red:    #C8102E;
+        --cs-color-flag-black:  #000000;
+        --cs-color-flag-orange: #EF7D00;
+        --cs-color-flag-green:  #198A00;
+    }
+
+    /* dark — only what differs */
+    [data-theme="nationalist"].dark {
+        color-scheme: dark;
+        /* ---------- Surfaces ---------- */
+        --cs-color-canvas:   #0F1410;   /* near-black with a green undertone */
+        --cs-color-surface:  #1A211B;   /* cards lifted off the canvas */
+        --cs-color-line:     #2E3A2F;
+        --cs-on-surface:     #ECE8DC;   /* warm off-white, not pure white */
+        --cs-on-primary:     #0B1409;
+        --cs-on-secondary:   #ECE8DC;
+        --cs-color-link:     #F26B7A;   /* lighter red for dark bg */
+        --cs-on-accent:     #FFFFFF;
+
+        /* ---------- Card ---------- */
+        --cs-color-card-header:  #232D24;
+        --cs-color-card-surface: #1A211B;
+
+        /* ---------- Primary — brighter green for dark bg ---------- */
+        --cs-color-primary:       #4CC23F;   /* lifted from #198A00 for contrast */
+        --cs-color-primary-hover: #6BD45E;
+
+        /* ---------- Secondary — cream, the flag's eagle contrast ---------- */
+        --cs-color-secondary:       #ECE8DC;
+        --cs-color-secondary-hover: #FFFFFF;
+
+        /* ---------- Accents ---------- */
+        --cs-color-accent:        #F24B4A;
+        --cs-color-accent-hover:  #FF8A97;
+        --cs-color-accent-soft:   #3A1A20;
+        --cs-color-accent-soft-fg:#FFB4BE;
+
+        --cs-color-warning:       #FF9A33;
+        --cs-color-warning-fg:    #1A0F00;
+
+        /* ---------- Geometry & shadow ---------- */
+        --cs-radius:        0.875rem;   /* dark rounder */
+        --cs-color-shadow:  none;
+    }
+}

@@ -1,0 +1,33 @@
+@layer variants {
+  :where(button).secondary {
+    background: var(--cs-color-secondary, var(--cs-color-border));
+    color: var(--cs-on-secondary);
+  }
+
+  :where(button).ghost {
+    background: transparent;
+    color: var(--cs-on-surface);
+    border-color: var(--cs-color-border);
+  }
+
+  :where(button).pill {
+    border-radius: var(--cs-radius-full);
+  }
+
+
+  :where(button.card) {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    padding: 0;
+    appearance: none;
+    text-align: left;
+    font: inherit;
+    color: var(--cs-on-surface);
+    background: var(--cs-color-canvas);
+  }
+  :where(button.card):hover:not(:disabled) {
+    background-color: var(--cs-color-primary);
+    color: var(--cs-on-surface);
+  }
+}

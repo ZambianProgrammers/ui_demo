@@ -1,0 +1,14 @@
+@layer structure {
+  :where(:root) {
+    --cs-radius-sm:   0.375rem;
+    --cs-radius:      0.625rem;
+    --cs-radius-lg:   1rem;
+    --cs-radius-full: 999px;
+    --cs-space-2: 0.5rem;
+    --cs-space-4: 1rem;
+    --cs-line-height: 1.6rem;
+    --cs-font-sans: system-ui, sans-serif;
+    --cs-transition: 210ms ease;
+    --cs-border-width: 1px;
+  }
+}

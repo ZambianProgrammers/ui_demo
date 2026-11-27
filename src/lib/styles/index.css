@@ -1,0 +1,12 @@
+/* Declare layer order once */
+@layer structure, theme, base, variants, utilities;
+
+/* Tokens first (structure defaults), then every theme's tokens */
+@import "./structure.css";
+@import "./themes/minimal/index.css";
+@import "./themes/nationalist/index.css";
+@import "./themes/sunset/index.css";
+
+/* Then element rules that consume the tokens */
+@import "./base.css";
+@import "./variants.css";

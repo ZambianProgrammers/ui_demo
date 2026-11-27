@@ -1,0 +1,20 @@
+/* ==========================================================================
+   FONTS — local files from /static/fonts
+   font-display: swap → text renders immediately in fallback, swaps when ready
+   ========================================================================== */
+
+@font-face {
+    font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+    font-family: 'Segoe UI Variable';
+    font-style: normal;
+    font-weight: 100 900;
+    src: url('/fonts/segoe-ui/SegUIVar.ttf') format('truetype'); /* Chrome 4+, Firefox 3.5+, IE 9+, Safari 3.1+, iOS 4.2+, Android Browser 2.2+ */
+}
+
+@layer theme {
+  [data-theme="nationalist"] {
+      --cs-font-sans:  "Segoe UI Variable", "Segoe UI", ui-sans-serif, system-ui, -apple-system, sans-serif;
+      --cs-font-serif: ui-serif, Georgia, "Times New Roman", serif;
+      --cs-font-mono:  "JetBrains Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+  }
+}

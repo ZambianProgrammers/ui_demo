@@ -1,0 +1,181 @@
+
+
+@layer base {
+    * {
+      box-sizing: border-box;
+    }
+    :where(html, body) {
+        min-width: 0;
+        margin: 0;
+        padding: 0;
+    }
+    :where(body) {
+        color: var(--cs-on-surface);
+        font-family: var(--cs-font-sans);
+        font-size: 1.1rem;
+        letter-spacing: 0.01rem;
+        background-color: var(--cs-color-canvas);
+        line-height: var(--cs-line-height);
+        transition: background-color var(--cs-transition), color var(--cs-transition);
+    }
+    :where(small, code, pre) {
+        font-family: var(--cs-font-mono);
+        font-size: 0.94rem;
+        letter-spacing: -0.01rem;
+        border: 1px solid var(--cs-color-line);
+    }
+    :where(h1) {
+        font-size: 2.2rem;
+        font-weight: 300;
+        margin: 0;
+    }
+    :where(h3) {
+        font-size: 1.5rem;
+        font-weight: 400;
+        margin: 0;
+    }
+    :where(h4) {
+        font-size: 1.1rem;
+        font-weight: 500;
+        margin: 0;
+    }
+    :where(h5) {
+        font-size: 0.9rem;
+        font-weight: 500;
+        margin: 0;
+    }
+    :where(button, a[role="button"]){
+        background-color: var(--cs-color-primary);
+        border: 0;
+        padding: var(--cs-space-2) var(--cs-space-4);
+        color: var(--cs-on-primary);
+        font: inherit;
+        cursor: pointer;
+        transition: background-color var(--cs-transition);
+    }
+    :where(
+    button:hover:not(:disabled),
+    a[role="button"]:hover:not(:disabled)){
+        background-color: var(--cs-color-primary-hover);
+    }
+
+    :where(button, label, .card) {
+        cursor: pointer;
+    }
+
+    :where(input, select, textarea) {
+        background: var(--cs-color-canvas);
+        color: var(--cs-on-surface);
+        border: var(--cs-border-width) solid var(--cs-color-line);
+        border-radius: var(--cs-radius-sm);
+        padding: var(--cs-space-2);
+        font: inherit;
+    }
+
+    :where(a) {
+        color: var(--cs-color-link);
+        text-decoration: none;
+    }
+    :where(a:hover:not(:disabled)) {
+        text-decoration: underline;
+    }
+
+    :where(hr) {
+        border: 0;
+        border-top: var(--cs-border-width) solid var(--cs-color-line);
+        width: 100%;
+    }
+
+    /* CARD */
+    .card {
+        min-width: 8rem;
+        max-width: 100%;
+        border-radius: 3px;
+        border: 1px solid var(--cs-color-line);
+        transition: var(--cs-transition);
+    }
+    .card .card-header {
+        padding: 0.5rem 1rem;
+        background-color: var(--cs-color-card-header);
+        font-weight: 500;
+    }
+    .card .card-content {
+        padding: 0.5rem 1rem;
+        background-color: var(--cs-color-surface);
+
+    }
+    .card .card-footer {
+        padding: 0.5rem 1rem;
+        background-color: var(--cs-color-canvas);
+    }
+    .card-header,
+    .card-content,
+    .card-footer {
+      display: block;
+    }
+    .card:focus-visible {
+      outline: 2px solid var(--cs-color-primary);
+      outline-offset: 3px;
+    }
+    .card:hover {
+        transform: translateX(-2px) translateY(-2px);
+        box-shadow: 2px 2px 8px var(--cs-color-shadow);
+    }
+}
+
+/* Theme Toggle animation using View Transitions API
+    Browser support: Chrome/Edge 111+, Safari 18+, Firefox 144+
+*/
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation: none;
+  mix-blend-mode: normal;
+}
+/* Optional: prevent the whole document from cross-fading under the clip */
+::view-transition-old(root) { z-index: 1; }
+::view-transition-new(root) { z-index: 2; }
+/* Prevents the site from transitioning together with the theme wipe  */
+html.theme-transitioning body,
+html.theme-transitioning body * {
+  transition: none !important;
+}
+
+
+/*  Scrollbar styling
+*/
+:root {
+  /* The root needs access to the token for the page scrollbar. */
+  scrollbar-color: var(--cs-color-primary) transparent;
+  scrollbar-width: thin;
+}
+/* Chromium, Safari, and other WebKit/Blink browsers */
+
+/* Fallback for browsers that don't support standard scrollbar properties */
+@supports not (scrollbar-color: orange transparent) {
+  :global(*::-webkit-scrollbar) {
+    width: 18px;
+    height: 10px;
+  }
+
+  *::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  *::-webkit-scrollbar-thumb {
+    background-color: var(--cs-color-primary);
+    border: 2px solid transparent;
+    border-radius: 999px;
+    background-clip: content-box;
+  }
+
+  *::-webkit-scrollbar-thumb:hover {
+    background-color: var(
+      --cs-color-primary-hover,
+      var(--cs-color-primary)
+    );
+  }
+
+  *::-webkit-scrollbar-corner {
+    background: transparent;
+  }
+}

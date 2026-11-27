@@ -1,0 +1,90 @@
+/* ==========================================================================
+   FONTS — local files from /static/fonts
+   font-display: swap → text renders immediately in fallback, swaps when ready
+   ========================================================================== */
+
+@font-face {
+    font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+    font-family: 'Outfit';
+    font-style: normal;
+    font-weight: 100 900;
+    src: url('/fonts/outfit/Outfit-VariableFont_wght.woff2') format('woff'); /* Chrome 4+, Firefox 3.5+, IE 9+, Safari 3.1+, iOS 4.2+, Android Browser 2.2+ */
+}
+
+/* --- Thin (100) --- */
+@font-face {
+  font-family: "Alegreya Sans";
+  src: url("/fonts/AlegreyaSans-Thin.woff2") format("woff2"),
+       url("/fonts/AlegreyaSans-ThinItalic.woff2") format("woff2");
+  font-weight: 100;
+  font-style: normal italic;
+  font-display: swap;
+}
+
+/* --- Light (300) --- */
+@font-face {
+  font-family: "Alegreya Sans";
+  src: url("/fonts/AlegreyaSans-Light.woff2") format("woff2"),
+       url("/fonts/AlegreyaSans-LightItalic.woff2") format("woff2");
+  font-weight: 300;
+  font-style: normal italic;
+  font-display: swap;
+}
+
+/* --- Regular / Book (400) --- */
+@font-face {
+  font-family: "Alegreya Sans";
+  src: url("/fonts/AlegreyaSans-Regular.woff2") format("woff2"),
+       url("/fonts/AlegreyaSans-Italic.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal italic;
+  font-display: swap;
+}
+
+/* --- Medium (500) --- */
+@font-face {
+  font-family: "Alegreya Sans";
+  src: url("/fonts/AlegreyaSans-Medium.woff2") format("woff2"),
+       url("/fonts/AlegreyaSans-MediumItalic.woff2") format("woff2");
+  font-weight: 500;
+  font-style: normal italic;
+  font-display: swap;
+}
+
+/* --- Bold (700) --- */
+@font-face {
+  font-family: "Alegreya Sans";
+  src: url("/fonts/AlegreyaSans-Bold.woff2") format("woff2"),
+       url("/fonts/AlegreyaSans-BoldItalic.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal italic;
+  font-display: swap;
+}
+
+/* --- Extra Bold (800) --- */
+@font-face {
+  font-family: "Alegreya Sans";
+  src: url("/fonts/AlegreyaSans-ExtraBold.woff2") format("woff2"),
+       url("/fonts/AlegreyaSans-ExtraBoldItalic.woff2") format("woff2");
+  font-weight: 800;
+  font-style: normal italic;
+  font-display: swap;
+}
+
+/* --- Black (900) --- */
+@font-face {
+  font-family: "Alegreya Sans";
+  src: url("/fonts/AlegreyaSans-Black.woff2") format("woff2"),
+       url("/fonts/AlegreyaSans-BlackItalic.woff2") format("woff2");
+  font-weight: 900;
+  font-style: normal italic;
+  font-display: swap;
+}
+
+@layer theme {
+  [data-theme="sunset"] {
+      --cs-font-sans:  "Outfit", ui-sans-serif, system-ui, "Segoe UI", -apple-system, sans-serif;
+      --cs-font-serif: ui-serif, Georgia, "Times New Roman", serif;
+      --cs-font-mono:  "JetBrains Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+  }
+}

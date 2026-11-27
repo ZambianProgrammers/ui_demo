@@ -1,0 +1,50 @@
+@layer theme {
+    /* light (default) */
+    [data-theme="minimal"] {
+      color-scheme: light;
+
+      --cs-color-canvas: #ebebec;
+      --cs-color-surface: #fefefe;
+      --cs-color-line: #bbbbbb;
+      --cs-on-surface: #323232;
+      --cs-on-primary: #ececec;
+      --cs-on-secondary: #373737;
+      --cs-color-link: #C25310;
+
+      /* CARD */
+      --cs-color-card-header: #F1F5F8;
+      --cs-color-card-surface: #7F7F7F;
+
+      --cs-color-primary:   #F08A4B;
+      --cs-color-primary-hover: #F5A06B;
+
+      --cs-color-secondary:  #D9F8CB;
+      --cs-color-secondary-hover: #A0F56B;
+
+      --cs-radius:    0.5rem;  /* light round */
+      --cs-color-shadow: #33333344;
+    }
+
+    /* dark — only what differs */
+    [data-theme="minimal"].dark {
+      color-scheme: dark;
+      --cs-color-canvas: #1d1d1d;
+      --cs-color-surface: #363630;
+      --cs-color-line: #777777;
+      --cs-on-surface: #ececec;
+      --cs-on-primary: #323232;
+
+      /* CARD */
+      --cs-color-card-header: #5C666B;
+      --cs-color-card-surface: #defede;
+
+      --cs-color-primary:   #F08A4B;
+      --cs-color-primary-hover: #F5A06B;
+
+      --cs-color-secondary: #ADDAB3;
+      --cs-color-secondary-hover: #A0F56B;
+
+      --cs-radius:    0.875rem;  /* dark rounder */
+      --cs-color-shadow: none;
+    }
+}
